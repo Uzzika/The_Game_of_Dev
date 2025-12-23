@@ -1,0 +1,10 @@
+build/
+.git/
+.vscode/
+.devcontainer/
+.idea/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
