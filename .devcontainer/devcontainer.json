@@ -4,6 +4,7 @@
     "dockerfile": "../Dockerfile"
   },
   "workspaceFolder": "/work",
+  "forwardPorts": [8080],
   "workspaceMount": "source=${localWorkspaceFolder},target=/work,type=bind",
   "customizations": {
     "vscode": {

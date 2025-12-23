@@ -8,3 +8,10 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 add_executable(The_Game_Of_Dev
     src/main.cpp
 )
+
+# Echo server использует POSIX-заголовки (arpa/inet.h и т.п.), поэтому собираем только на Linux/Unix
+if(UNIX)
+    add_executable(echo_server
+        src/echo_server.cpp
+    )
+endif()
